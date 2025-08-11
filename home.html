@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home Page</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/sweetalert2@11.7.27/dist/sweetalert2.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+
+  <link rel="stylesheet" href="CSS/homee.css">
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand-lg">
+    <div class="container-fluid d-flex align-items-center justify-content-around">
+
+      <a class="navbar-brand" href="#"> 🏰 Hogwarts Shop</a>
+
+
+      <div class="flex-grow-1"></div>
+
+      <div class="d-flex align-items-center">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse ms-3" id="navbarSupportedContent">
+          <ul class="navbar-nav mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="home.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="products.html" >Products</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="addProduct.html">Add Product</a>
+            </li>
+            
+        <button class="lgin-btn" style="border-radius: 10px; transition: all 0.5s ease ; border: 1px solid  rgb(3, 3, 108);"><a class="nav-link active" aria-current="page" href="index.html" >Logout</a> </button>      
+            
+
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </nav>
+
+
+  <!-- Swiper -->
+  <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide hogo-img">
+        <div class="slideContent animate-slide-up">
+          <h3 style="color: aliceblue; ">
+            <pre><i class="fa-solid fa-wand-sparkles"></i>  Welcome to Hogwarts Shop  <i class="fa-solid fa-wand-sparkles"></i></pre>
+          </h3> <br>
+          <h2 style="color: aliceblue;">Step into the Wizarding World – Shop the Magic</h2> <br> <br>
+          <button> <a href="products.html" style="text-decoration: none;color: aliceblue;">Explore Now </a></button>
+        </div>
+      </div>
+
+      <!-- Greffindor -->
+      <div class="swiper-slide greff-img d-flex " style="padding-left: 15px;">
+        <div class="animate-slide-up images-container">
+          <div class="row g-3">
+            <div class="col-6">
+              <img src="images/2ee3374dce97bda6233ba6207674720d.jpg" alt="greff-robe" class="img-fluid rounded">
+            </div>
+            <div class="col-6">
+              <img src="images/f1f82ef2e34ab15e039bf1aaed469861.jpg" alt="greff-gloves" class="img-fluid rounded">
+            </div>
+            <div class="col-6">
+              <img src="images/b5a28d21c04f16644e29c0204d009a75.jpg" alt="greff-wand" class="img-fluid rounded">
+            </div>
+            <div class="col-6">
+              <img src="images/4ef8420ed8c23eb4b61b2214b417326c.jpg" alt="greff-scarf" class="img-fluid rounded">
+            </div>
+            <div class="col-12 text-center">
+              <p>Show your courage with Gryffindor</p>
+              <button><a href="products.html#grf-sec"  style="text-decoration: none;color: aliceblue;"> Shop Gryffindor</a></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+<!-- slythrin -->
+      <div class="swiper-slide slyth-img d-flex " style="padding-left: 15px;">
+        <div class="animate-slide-up images-container ">
+          <div class="row g-3">
+            <div class="col-6">
+              <img src="images\739f9cb801ee633122b26615a2e10d61.jpg" alt="slyth-robe" class="img-fluid rounded">
+            </div>
+            <div class="col-6">
+              <img src="images\2b7812666ee21ba439fe2d76cd36c695.jpg" alt="slyth-gloves" class="img-fluid rounded">
+            </div>
+            <div class="col-6">
+              <img src="images\1722beb633420efb13faa57f7c662a24.jpg" alt="slyth-wand" class="img-fluid rounded">
+            </div>
+            <div class="col-6">
+              <img src="images\e39a21751dc49d3774bd7d3ffe4dbe57.jpg" alt="slyth-scarf" class="img-fluid rounded">
+            </div>
+            <div class="col-12 text-center">
+              <p>Embrace ambition with Slytherin</p>
+              <button><a href="products.html#sly-sec" style="text-decoration: none;color: aliceblue;">Shop Slytherin</a> </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+<!-- Ravenclaw  -->
+      <div class="swiper-slide Raven-img d-flex " style="padding-left: 15px;">
+        <div class="animate-slide-up images-container ">
+          <div class="row g-3">
+            <div class="col-6">
+              <img src="images\f4b054a193f06fed124fb7d4820d3452.jpg" alt="Raven-robe" class="img-fluid rounded">
+            </div>
+            <div class="col-6">
+              <img src="images\f1cc15693044108855a869b73adf644b.jpg" alt="Raven-gloves" class="img-fluid rounded">
+            </div>
+            <div class="col-6">
+              <img src="images\43889f06eec26abac2a1a1b2e4d8cda4.jpg" alt="Raven-wand" class="img-fluid rounded">
+            </div>
+            <div class="col-6">
+              <img src="images\2e67336f9a243b69b7292d1ccd17e06e.jpg" alt="Raven-scarf" class="img-fluid rounded">
+            </div>
+            <div class="col-12 text-center">
+              <p>Show your wisdom with Ravenclaw</p>
+              <button><a href="products.html#rav-sec"  style="text-decoration: none;color: aliceblue;">Shop Ravenclaw</a></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+<!-- Hufflepuff -->
+    <div class="swiper-slide Huff-img d-flex " style="padding-left: 15px;">
+        <div class="animate-slide-up images-container ">
+          <div class="row g-3">
+            <div class="col-6">
+              <img src="images\4cea13f0fcc98c4540700179b2dce4bc.jpg" alt="Huff-robe" class="img-fluid rounded">
+            </div>
+            <div class="col-6">
+              <img src="images\479e81c0e7fe9952063090590a3483a8.jpg" alt="Huff-gloves" class="img-fluid rounded">
+            </div>
+            <div class="col-6">
+              <img src="images\e43a28d7a8e0c5bbf2c363c8c186e48f.jpg" alt="Huff-wand" class="img-fluid rounded">
+            </div>
+            <div class="col-6">
+              <img src="images\2b77577f5735ee790444b5f1db7f6c54.jpg" alt="Huff-scarf" class="img-fluid rounded">
+            </div>
+            <div class="col-12 text-center">
+              <p>Display loyalty with Hufflepuff</p>
+              <button><a href="products.html#huf-sec"  style="text-decoration: none;color: aliceblue;"> Shop Hufflepuff</a></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="swiper-slide final-magic-slide">
+  <div class="final-content">
+    <h2>Unlock Your Magical Style Today ✨</h2>
+    <p>Step into the wizarding world — your Hogwarts adventure starts here!</p>
+    <button><a href="about.html" style="text-decoration: none; color: aliceblue;"> Join the Magic </a></button>
+  </div>
+</div>
+     
+    </div>
+    <div class="swiper-pagination"></div>
+  </div>
+
+
+
+
+
+  
+<!-- footer -->
+ <footer class="footer text-center text-lg-start">
+  <div class="container p-4">
+    <div class="row">
+      <div class="col-lg-4 col-md-6 mb-4 mb-md-0">
+        <h5 class="text-uppercase">Hogwarts Shop 🏰✨</h5>
+        <p>
+          Bringing magic to every PotterHead around the world with enchanted robes, rare wands, and magical accessories.
+        </p>
+      </div>
+
+      
+      <div class="col-lg-4 col-md-6 mb-4 mb-md-0">
+        <h5 class="text-uppercase">Quick Links</h5>
+        <ul class="list-unstyled mb-0">
+          <li><a href="home.html" class="text-dark">Home</a></li>
+          <li><a href="products.html" class="text-dark">Products</a></li>
+          <li><a href="about.html" class="text-dark">About</a></li>
+          <li><a href="addProduct.html" class="text-dark">Add Product</a></li>
+        </ul>
+      </div>
+
+    
+      <div class="col-lg-4 col-md-12 mb-4 mb-md-0">
+        <h5 class="text-uppercase">Follow Us</h5>
+        <a href="#" class="me-3 text-dark"><i class="fab fa-facebook fa-lg"></i></a>
+        <a href="#" class="me-3 text-dark"><i class="fab fa-instagram fa-lg"></i></a>
+        <a href="#" class="me-3 text-dark"><i class="fab fa-twitter fa-lg"></i></a>
+        <a href="#" class="text-dark"><i class="fab fa-youtube fa-lg"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="text-center p-3 copyright">
+    © 2025 Hogwarts Shop | All rights reserved.
+  </div>
+</footer>
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+ 
+    <script src="JS/mainn.js"></script>
+</body>
+</html>

@@ -1,0 +1,143 @@
+body {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+     font-family: Cinzel Decorative;
+}
+body{
+    height: 100vh;
+   padding-top: 61px;
+}
+
+.navbar{
+  position: fixed;  
+  top: 0;           
+  left: 0;
+  width: 100%;     
+  z-index: 1000;   
+}
+
+.navbar.navbar-expand-lg{
+    color: aliceblue;
+ background-color:rgb(204, 196, 219);
+}
+.navbar-brand{
+    margin-left: 50px;
+    font-weight: bold;
+    font-size: 25px;
+    color: rgb(3, 3, 108);
+}
+
+ul{
+ 
+    li{
+        margin: 0px 20px;
+         color: rgb(3, 3, 108);
+    }
+}
+
+.navbar-nav li{
+    position: relative;
+}
+
+.navbar-nav li::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 5px;
+  width: 100%;
+  height: 3px;
+  border-radius: 30%;
+  background-color: rgb(3, 3, 108);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.5s ease;
+}
+
+.navbar-nav li:hover::after {
+  transform: scaleX(1);
+}
+
+.lgin-btn:hover{
+    background-color: rgb(3, 3, 108);
+    color: rgb(255, 255, 255);
+}
+
+
+/* Header */
+.about-header {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+     url(../images/7c6714dde6ee042c9838a54a005b4649.jpg); 
+    background-blend-mode:color-burn;
+    background-size: cover;
+    background-position: center center;
+    padding: 100px 20px;
+    height: 55vh;
+    text-align: center;
+    color: rgba(8, 2, 46, 0.2);
+    text-shadow: 1px 1px 1px rgb(244, 229, 14);
+}
+
+.about-header h1 {
+    font-size: 3rem;
+}
+
+/* Sections */
+.section-title {
+    color:black;
+    margin-bottom: 20px;
+}
+
+.story-section, 
+.mission-section {
+    padding: 50px 20px;
+    background-color: rgba(255, 215, 0, 0.05);
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+/* Offer Cards */
+.icon-box {
+    background-color: rgba(255, 215, 0, 0.08);
+    border: 1px solid rgba(114, 95, 238, 0.2);
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.icon-box:hover {
+    transform: translateY(-5px);
+    background-color: rgba(255, 215, 0, 0.2);
+}
+
+p {
+    text-transform: capitalize;
+}
+
+
+
+.footer {
+  
+  background-color: rgb(204, 196, 219); 
+  color: rgb(3, 3, 108);
+}
+
+.footer h5 {
+  font-weight: bold;
+}
+
+.footer a {
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer a:hover {
+  color: gold;
+}
+
+.footer .copyright {
+  background-color: rgba(0, 0, 0, 0.05);
+  color: rgb(3, 3, 108);
+  font-size: 0.9rem;
+}

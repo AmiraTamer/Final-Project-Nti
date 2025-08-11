@@ -1,0 +1,484 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Cinzel Decorative;
+}
+body{
+    height: 100vh;
+   padding-top: 61px;
+}
+.navbar{
+  position: fixed;  
+  top: 0;           
+  left: 0;
+  width: 100%;      
+  z-index: 1000;    
+}
+
+.navbar.navbar-expand-lg{
+    color: aliceblue;
+ background-color:rgb(204, 196, 219);
+}
+.navbar-brand{
+    margin-left: 50px;
+    font-weight: bold;
+    font-size: 25px;
+    color: rgb(3, 3, 108);
+}
+
+ul{
+ 
+    li{
+        margin: 0px 20px;
+         color: rgb(3, 3, 108);
+    }
+}
+
+
+.navbar-nav li{
+    position: relative;
+}
+
+.navbar-nav li::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 5px;
+  width: 100%;
+  height: 3px;
+  border-radius: 30%;
+  background-color: rgb(3, 3, 108);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.5s ease;
+}
+
+.navbar-nav li:hover::after {
+  transform: scaleX(1);
+}
+
+
+.lgin-btn:hover{
+    background-color: rgb(3, 3, 108);
+    color: rgb(255, 255, 255);
+}
+
+
+.swiper {
+  width: 100%;
+  height: 100vh;
+}
+
+.swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      background: #444;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+}
+
+.swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+}
+
+/* slide1 hogwrats */
+.hogo-img{
+      background-image: url(../images/1039797616f68c5be3ff5ed26ac76ded.jpg);
+      background-position: center center;
+      background-repeat: no-repeat;
+      background-size: cover;
+}
+
+.hogo-img {
+  display: flex;
+  flex-direction: column; 
+  align-items: center; 
+  justify-content: center; 
+  height: 100%; 
+  text-align: center;
+}
+.hogo-img h2 {
+  margin-bottom: 15px; 
+}
+.hogo-img button {
+  color: aliceblue;
+  padding: 10px 20px;
+  background :none;
+  border: 1px #5758ff solid;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.5s ease;
+}
+button:hover{
+  transform: translateY(-8px);
+ background-color: #5758ff;
+}
+
+.animate-slide-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease;
+}
+
+
+.swiper-slide-active .animate-slide-up {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+/* slide2 Greffindor */
+
+.swiper-slide.greff-img {
+  background-image: url(../images/ce39c563afa3ce69d58bfbd04570c170.jpg);
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+
+
+.images-container {
+  width: 50%;
+}
+
+
+
+.images-container img {
+  width: 90%;
+  object-fit: cover;
+  
+}
+
+
+@media (max-width: 768px) {
+  .images-container,
+  .right-content {
+    width: 100%;
+  }
+}
+
+
+.swiper-slide.greff-img {
+  display: flex;
+  justify-content: flex-start; 
+  align-items: flex-start;
+  padding: 30px;
+  box-sizing: border-box;
+}
+
+
+.images-container {
+  width: 50%;
+  /* background-color: rgba(255, 228, 196, 0.8); */
+  padding: 30px;
+  box-sizing: border-box;
+
+}
+
+
+.images-container img {
+  width: 90%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+
+.images-container p {
+  font-family: 'Cinzel', serif; 
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-align: center;
+  color: aliceblue; 
+  margin-top: 15px;
+
+}
+
+.greff-img .images-container p {
+text-shadow: 2px 2px 15px #f50808; 
+}
+
+
+.greff-img .images-container button {
+  margin-top: 10px;
+  padding: 8px 20px;
+  background:none ;
+  color: white;
+  border: 1.5px  #440303 solid;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.5s ease;
+}
+
+.greff-img .images-container button:hover {
+  background-color: #440303;
+  transform: translateY(-8px);
+}
+
+/*ع الموبايل  */
+@media (max-width: 768px) {
+  .greff-img {
+    justify-content: center;
+  }
+ .images-container {
+    width: 100%;
+    padding: 20px;
+  }
+.images-container img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+/* slide3 slythrin */
+
+.swiper-slide.slyth-img{
+background-image: url(../images/5dd8af1ecbd64557cd24abbebc94b363.jpg);
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+
+.swiper-slide.slyth-img{
+  display: flex;
+  justify-content: flex-start; 
+  align-items: flex-start;
+  padding: 30px;
+  box-sizing: border-box;
+}
+
+.slyth-img .images-container p {
+text-shadow: 2px 2px 15px #05ebae; 
+}
+
+
+.slyth-img .images-container button {
+  margin-top: 10px;
+  padding: 8px 20px;
+  background:none ;
+  color: white;
+  border: 1.5px  #03694e solid;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.5s ease;
+}
+
+.slyth-img .images-container button:hover {
+  background-color: #03694e;
+  transform: translateY(-8px);
+}
+
+
+/* slide4 Ravenclaw */
+
+.swiper-slide.Raven-img{
+background-image: url(../images/516477dd0bb0c51691ab2a3cc4db1ffe.jpg);
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+
+.swiper-slide.Raven-img{
+  display: flex;
+  justify-content: flex-start; 
+  align-items: flex-start;
+  padding: 30px;
+  box-sizing: border-box;
+}
+
+
+.Raven-img .images-container button {
+  margin-top: 10px;
+  padding: 8px 20px;
+  background:none ;
+  color: white;
+  border: 1.5px  #0798d2 solid;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.5s ease;
+}
+
+.Raven-img .images-container button:hover {
+  background-color: #0798d2;
+  transform: translateY(-8px);
+}
+
+.Raven-img .images-container p {
+text-shadow: 2px 2px 15px #01a1e0; 
+
+}
+
+
+
+/* slide5 Hufflepuff */
+
+.swiper-slide.Huff-img{
+background-image: url(../images/8b49a0f4ff4e23b896b7e227ee05c6b4.jpg);
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+
+.swiper-slide.Huff-img{
+  display: flex;
+  justify-content: flex-start; 
+  align-items: flex-start;
+  padding: 30px;
+  box-sizing: border-box;
+}
+
+
+.Huff-img .images-container button {
+  margin-top: 10px;
+  padding: 8px 20px;
+  background:none ;
+  color: white;
+  border: 1.5px #bab707 solid;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.5s ease;
+}
+
+.Huff-img .images-container button:hover {
+  background-color:#bab707;
+  transform: translateY(-8px);
+}
+
+.Huff-img .images-container p {
+text-shadow: 2px 2px 15px #f4ff1b; 
+
+}
+
+
+/* السلايد الأخير */
+.final-magic-slide {
+  background-image: url(../images/e3e043a362827f0d12bfc07b7e56c08e.jpg); /* حطي صورة هوجورتس بالليل */
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px;
+  position: relative;
+}
+
+/* طبقة غامقة عشان النص يبان */
+.final-magic-slide::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+/* المحتوى */
+.final-content {
+  position: relative;
+  color: white;
+  max-width: 700px;
+  z-index: 2;
+  animation: fadeInUp 1.2s ease;
+}
+
+.final-content h2 {
+  font-family: 'Cinzel Decorative', serif;
+  font-size: 3rem;
+  margin-bottom: 15px;
+  text-shadow: 2px 2px 8px rgba(255, 255, 255, 0.2);
+}
+
+.final-content p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  color: #f1f1f1;
+}
+
+/* الزر */
+.final-content button {
+  padding: 15px 30px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  background: none;
+  border: 1.5px solid #f4f406;
+  color: #f4f406;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+}
+
+.final-content button:hover {
+  background: #f4f406;
+  color:aliceblue;
+  box-shadow: 0 0 15px  #f4f406;
+  transform: translateY(-5px);
+}
+
+/* تأثير دخول */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* موبايل */
+@media (max-width: 768px) {
+  .final-content h2 {
+    font-size: 2rem;
+  }
+  .final-content p {
+    font-size: 1rem;
+  }
+}
+
+
+
+.footer {
+  background-color: rgb(204, 196, 219); 
+  color: rgb(3, 3, 108);
+}
+
+.footer h5 {
+  font-weight: bold;
+}
+
+.footer a {
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer a:hover {
+  color: gold;
+}
+
+.footer .copyright {
+  background-color: rgba(0, 0, 0, 0.05);
+  color: rgb(3, 3, 108);
+  font-size: 0.9rem;
+}

@@ -1,0 +1,404 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Cinzel Decorative;
+}
+body{
+    height: 100vh;
+   padding-top: 61px;
+overflow-x: hidden;
+}
+.navbar{
+  position: fixed;  
+  top: 0;           
+  left: 0;
+  width: 100%;     
+  z-index: 1000;   
+}
+
+.navbar.navbar-expand-lg{
+    color: aliceblue;
+ background-color:rgb(204, 196, 219);
+}
+.navbar-brand{
+    margin-left: 50px;
+    font-weight: bold;
+    font-size: 25px;
+    color: rgb(3, 3, 108);
+}
+
+ul{
+ 
+    li{
+        margin: 0px 20px;
+         color: rgb(3, 3, 108);
+    }
+}
+.navbar-nav li{
+    position: relative;
+}
+
+.navbar-nav li::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 5px;
+  width: 100%;
+  height: 3px;
+  border-radius: 30%;
+  background-color: rgb(3, 3, 108);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.5s ease;
+}
+
+.navbar-nav li:hover::after {
+  transform: scaleX(1);
+}
+
+
+.lgin-btn:hover{
+    background-color: rgb(3, 3, 108);
+    color: rgb(255, 255, 255);
+}
+
+
+
+
+/* Header */
+.product-header {
+    background-image: linear-gradient(120deg,rgba(0, 0, 0, 0.6), rgba(93, 90, 90, 0.6)),
+    url(../images/3a8790d8665660cc1d385c24d537b910.jpg); 
+    background-blend-mode:color-burn;
+    background-size: cover;
+    background-position: center center;
+    padding: 100px 20px;
+    height: 60vh;
+    text-align: center;
+    color: aliceblue;
+
+}
+.sales-banner {
+    background-color: rgba(255, 215, 0, 0.05);
+    color: #1e1e27;
+    font-weight: bold;
+    font-size: 1.2rem;
+    overflow: hidden;
+    white-space: nowrap;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px #f5d76e;
+    text-align: center;
+    span{
+        background-color: #f5d76e ;
+    }
+}
+
+.sales-text {
+    padding-top: 15px;
+    display: inline-block;
+    padding-left: 100%;
+    animation: scrollText 15s linear infinite;
+}
+
+
+@keyframes scrollText {
+    0% {transform: translateX(0%);}
+    100% { transform: translateX(-100%); }
+}
+
+
+.title-container {
+  position: relative;
+  text-align: center;
+  margin: 40px auto;
+}
+
+.title-container::after {
+  content: "";
+  position: absolute;
+  bottom: -10px; 
+  left: 50%; 
+  transform: translateX(-50%); 
+  width: 120px;
+  height: 3px;
+  background: #f5d76e;
+  border-radius: 50%;
+}
+
+
+@media (max-width: 600px) {
+  .title-container::after {
+    width: 80px; 
+  }
+}
+
+
+section {
+    margin-bottom: 40px;
+    padding: 40px;
+}
+
+.products-container {
+    display: grid;
+    gap: 15px;
+    grid-template-columns: repeat(1, 1fr); 
+}
+
+@media (min-width: 576px) {
+  .products-container {
+    grid-template-columns: repeat(2, 1fr); /* عمودين */
+  }
+}
+
+@media (min-width: 768px) {
+  .products-container {
+    grid-template-columns: repeat(3, 1fr); /* 3 أعمدة */
+  }
+}
+
+@media (min-width: 992px) {
+  .products-container {
+    grid-template-columns: repeat(4, 1fr); /* 4 أعمدة */
+  }
+}
+
+.product-card {
+    background: white;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+.product-card:hover {
+    transform:translateY(-10px);
+}
+
+.product-card img {
+    max-width: 100%;
+    height: 60%;
+    border-radius: 8px;
+}
+
+
+#gryffindor-container .add-btn, #gryffindor-container  .remove-btn {
+    padding: 10px 15px;
+    margin: 10px;
+    background: none;
+    color: aliceblue;
+    border: 1.5px #440303 solid;
+    background-color: #440303;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.5s ease;
+}
+
+#gryffindor-container .add-btn:hover {
+    transform: scale(1.01);
+    background: none;
+    color: #440303;
+}
+
+#gryffindor-container .remove-btn:hover {
+    transform: scale(1.01);
+    background: none;
+    color: #440303;
+}
+
+
+
+#Slytherin-container .add-btn, #Slytherin-container  .remove-btn {
+    padding: 10px 15px;
+    margin: 10px;
+    background: none;
+    color: aliceblue;
+    border: 1.5px #03694e solid;
+    background-color: #03694e;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.5s ease;
+}
+
+#Slytherin-container .add-btn:hover {
+    transform: scale(1.01);
+    background: none;
+    color:#03694e;
+}
+
+#Slytherin-container .remove-btn:hover {
+    transform: scale(1.01);
+    background: none;
+    color: #03694e;
+}
+
+/*  #bab707 */
+
+
+#Hufflepuff-container .add-btn, #Hufflepuff-container  .remove-btn {
+    padding: 10px 15px;
+    margin: 10px;
+    background: none;
+    color: aliceblue;
+    border: 1.5px #bab707  solid;
+    background-color: #bab707 ;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.5s ease;
+}
+
+#Hufflepuff-container .add-btn:hover {
+    transform: scale(1.01);
+    background: none;
+    color:#bab707 ;
+}
+
+#Hufflepuff-container .remove-btn:hover {
+    transform: scale(1.01);
+    background: none;
+    color:#bab707 ;
+}
+
+
+
+#Ravenclaw-container .add-btn, #Ravenclaw-container  .remove-btn {
+    padding: 10px 15px;
+    margin: 10px;
+    background: none;
+    color: aliceblue;
+    border: 1.5px #0798d2  solid;
+    background-color: #0798d2 ;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.5s ease;
+}
+
+#Ravenclaw-container .add-btn:hover {
+    transform: scale(1.01);
+    background: none;
+    color:#0798d2 ;
+}
+
+#Ravenclaw-container .remove-btn:hover {
+    transform: scale(1.01);
+    background: none;
+    color:#0798d2 ;
+}
+
+
+#CstAcss-container .add-btn, #CstAcss-container  .remove-btn {
+    padding: 10px 15px;
+    margin: 10px;
+    background: none;
+    color: aliceblue;
+    border: 1.5px #011f2b  solid;
+    background-color: #011f2b ;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.5s ease;
+}
+#CstAcss-container .add-btn:hover {
+    transform: scale(1.01);
+    background: none;
+    color:#011f2b ;
+}
+
+#CstAcss-container .remove-btn:hover {
+    transform: scale(1.01);
+    background: none;
+    color:#011f2b ;
+}
+
+
+
+
+
+
+#CustAccess-container .add-btn, #CustAccess-container  .remove-btn {
+    padding: 10px 15px;
+    margin: 10px;
+    background: none;
+    color: aliceblue;
+    border: 1.5px #4704fe  solid;
+    background-color: #4704fe ;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.5s ease;
+}
+#CustAccess-container .add-btn:hover {
+    transform: scale(1.01);
+    background: none;
+    color:#4704fe ;
+}
+
+#CustAccess-container .remove-btn:hover {
+    transform: scale(1.01);
+    background: none;
+    color:#4704fe;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.footer {
+  background-color: rgb(204, 196, 219); 
+  color: rgb(3, 3, 108);
+}
+
+.footer h5 {
+  font-weight: bold;
+}
+
+.footer a {
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer a:hover {
+  color: gold;
+}
+
+.footer .copyright {
+  background-color: rgba(0, 0, 0, 0.05);
+  color: rgb(3, 3, 108);
+  font-size: 0.9rem;
+}
+
+
+
+.floating-icon {
+    position: fixed;
+    bottom: 40px;
+    right: 40px; 
+    z-index: 1000; 
+    background-color:rgb(3, 3, 108); 
+    border-radius: 50%;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.floating-icon:hover {
+    transform: scale(1.1); 
+}
+
+.floating-icon i {
+    color: aliceblue;
+    width: 100%;
+    height: auto;
+}

@@ -69,7 +69,7 @@ var swiper = new Swiper(".mySwiper", {
 
 
 
-// Arrays for houses and custom products
+// Arrays 
 const gryffindor = [
   { name: "Gryffindor Robe", price: "Price : $50", img: "ProductImages/2ee3374dce97bda6233ba6207674720d.jpg" },
   { name: "Greyffindor Scarf", price: "Price : $30", img: "ProductImages/4ef8420ed8c23eb4b61b2214b417326c.jpg" },
@@ -120,7 +120,7 @@ const cusAcss= [
     { name: "Slytherin Bracelet", price: "Price : $14", img: "ProductImages/cffd65832074efd76568e524b37a3b0a.jpg" },
   ];
 
-// المصفوفة الخاصة بالمنتجات المخصصة، تُحمّل من localStorage لو موجودة
+//localstorageال
 const CustAccess = (() => {
   let storedd = localStorage.getItem("CustAccess");
   if (storedd) {
@@ -149,7 +149,7 @@ function saveCustAccess() {
 function renderProducts(products, containerId, houseName) {
   const container = document.getElementById(containerId);
   if (!container) return;
-  container.innerHTML = ""; // clear existing products
+  container.innerHTML = ""; 
 
   products.forEach((product, index) => {
     const card = document.createElement("div");
@@ -165,7 +165,7 @@ function renderProducts(products, containerId, houseName) {
   });
 }
 
-// Initial render call (put this where you want to render in your page)
+// render func
 function initialRenderAll() {
   renderProducts(gryffindor, "gryffindor-container", "gryffindor");
   renderProducts(Slytherin, "Slytherin-container", "Slytherin");
@@ -180,7 +180,7 @@ let count = 0;
 const cartCount = document.getElementById("cart-count");
 if (cartCount) cartCount.textContent = count;
 
-// Add to cart button logic
+// Add to cart button w zyadet el counter
 document.addEventListener("click", function (e) {
 if (e.target.classList.contains("add-btn")) {
     const productCard = e.target.closest(".product-card");
@@ -205,7 +205,7 @@ if (e.target.classList.contains("add-btn")) {
 
 });
 
-// Remove product button logic
+// Remove button w n2s el counter
 document.addEventListener("click", function (e) {
   if (e.target.classList.contains("remove-btn")) {
     const index = parseInt(e.target.getAttribute("data-index"));
@@ -304,14 +304,14 @@ if (addProductForm) {
       timer: 2000,
       timerProgressBar: true,
     }).then(() => {
-      window.location.href = "products.html"; // توجه تلقائي لصفحة المنتجات بعد الإضافة
+      window.location.href = "products.html"; 
     });
 
     addProductForm.reset();
   });
 }
 
-// شغّل العرض الأولي إذا الصفحة تحتوي على حاويات المنتجات
+
 window.addEventListener("DOMContentLoaded", () => {
   initialRenderAll();
 });
